@@ -3,7 +3,7 @@ import { ShoppingCart, Search, Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "framer-motion";
-import logoImg from "@assets/IMG-20251213-WA0007_1767498909518.jpg";
+import logoImg from "@assets/Picsart_26-01-04_09-29-18-694_1767499190268.png";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -39,7 +39,7 @@ export function Navbar() {
             <img 
               src={logoImg} 
               alt="Kelvro Logo" 
-              className="h-12 w-auto object-contain brightness-0 invert" 
+              className="h-14 w-auto object-contain" 
             />
           </Link>
 
