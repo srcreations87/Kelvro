@@ -3,6 +3,7 @@ import { ShoppingCart, Search, Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "framer-motion";
+import logoImg from "@assets/IMG-20251213-WA0007_1767498909518.jpg";
 
 export function Navbar() {
   const [location] = useLocation();
@@ -34,8 +35,12 @@ export function Navbar() {
       >
         <div className="container mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="text-2xl font-bold font-display tracking-[0.2em] text-white hover:text-white/80 transition-colors">
-            KELVRO
+          <Link href="/" className="flex items-center hover:opacity-80 transition-opacity">
+            <img 
+              src={logoImg} 
+              alt="Kelvro Logo" 
+              className="h-12 w-auto object-contain brightness-0 invert" 
+            />
           </Link>
 
           {/* Desktop Links */}
